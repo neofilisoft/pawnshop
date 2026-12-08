@@ -1,0 +1,6 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist-game",
+  "installCommand": "npm install",
+  "rewrites": [{ "source": "/", "destination": "/pawnshop5-enhanced.html" }]
+}
